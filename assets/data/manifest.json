@@ -257,76 +257,97 @@
   {
    "token": "display",
    "size": 76,
-   "lh": "130%",
+   "lh": "130% (99px)",
    "ls": "-1px",
    "w": 700
   },
   {
-   "token": "heading/1",
+   "token": "heading-1",
    "size": 48,
-   "lh": "120%",
-   "ls": "-2px",
+   "lh": "120% (58px)",
+   "ls": "-0.01em",
    "w": 700
   },
   {
-   "token": "heading/2",
+   "token": "heading-2",
+   "size": 40,
+   "lh": "130% (52px)",
+   "ls": "-0.02em",
+   "w": 700
+  },
+  {
+   "token": "heading-3",
    "size": 32,
-   "lh": "120%",
+   "lh": "131% (42px)",
    "ls": "0",
    "w": 700
   },
   {
-   "token": "heading/3",
+   "token": "heading-4",
    "size": 24,
-   "lh": "120%",
-   "ls": "+2px",
+   "lh": "133% (32px)",
+   "ls": "-0.02em",
    "w": 600
   },
   {
-   "token": "heading/4",
+   "token": "heading-5",
    "size": 20,
-   "lh": "140%",
+   "lh": "140% (28px)",
    "ls": "0",
-   "w": 700
+   "w": 500
   },
   {
-   "token": "body/md",
-   "size": 16,
-   "lh": "160%",
-   "ls": "0",
-   "w": 400
-  },
-  {
-   "token": "body/sm",
+   "token": "heading-6 / label-tag",
    "size": 14,
-   "lh": "160%",
-   "ls": "0",
-   "w": 400
-  },
-  {
-   "token": "label/tag",
-   "size": 14,
-   "lh": "160%",
-   "ls": "+10px",
+   "lh": "214% (30px)",
+   "ls": "+0.2em",
    "w": 400,
    "uc": true,
    "mono": true
   },
   {
-   "token": "code/block",
-   "size": 14,
-   "lh": "140%",
+   "token": "body",
+   "size": 16,
+   "lh": "187.5% (30px)",
    "ls": "0",
-   "w": 400,
-   "mono": true
+   "w": 400
   },
   {
-   "token": "code/inline",
-   "size": 14,
-   "lh": "160%",
+   "token": "body-strong",
+   "size": 16,
+   "lh": "187.5% (30px)",
+   "ls": "0",
+   "w": 700
+  },
+  {
+   "token": "body-italic",
+   "size": 16,
+   "lh": "187.5% (30px)",
+   "ls": "-0.03em",
+   "w": 400,
+   "italic": true
+  },
+  {
+   "token": "body-link",
+   "size": 16,
+   "lh": "187.5% (30px)",
    "ls": "0",
    "w": 400,
-   "mono": true
+   "ul": true
+  },
+  {
+   "token": "form-label",
+   "size": 16,
+   "lh": "150% (24px)",
+   "ls": "0",
+   "w": 500
+  },
+  {
+   "token": "body-sm",
+   "size": 14,
+   "lh": "160% (22px)",
+   "ls": "0",
+   "w": 400
   }
  ],
  "spacing": [

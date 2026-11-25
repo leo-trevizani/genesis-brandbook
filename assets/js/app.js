@@ -59,9 +59,9 @@
       pairErrT:'O erro mais comum do sistema',
       pairErr:'Rótulo branco sobre #46a239 mede 2,87:1 e reprova. A polaridade de text/on-brand INVERTE entre temas — nunca a fixe em branco.',
       typeT:'Tipografia',
-      typeI:'Plus Jakarta Sans carrega todo o sistema. Space Mono tem dois papéis e só dois: código e a sobrelinha label/tag. Sukhumvit Set — a face das diretrizes impressas — é vetor de logo e impressão, nunca texto vivo na web.',
-      typeOddT:'Dois valores parecem erro e não são',
-      typeOdd:'heading/3 tem tracking POSITIVO de +2px, e label/tag tem +10px. Ambos são deliberados — não normalize para zero.',
+      typeI:'Plus Jakarta Sans carrega títulos, subtítulos, corpo, botões e rótulos de formulário (pesos 400, 500, 600 e 700). Space Mono é reservada para sobrelinhas de seção (heading-6 / label-tag) em caixa alta a 14px com tracking +0.2em e metadados técnicos — nunca para parágrafos ou títulos principais. Sukhumvit Set aparece apenas como vetor no wordmark do logo, nunca em CSS ou texto vivo.',
+      typeOddT:'Governança tipográfica e regra do Space Mono',
+      typeOdd:'heading-6 / label-tag usa Space Mono a 14px em caixa alta com tracking +0.2em e entrelinha de 30px — em colunas estreitas de tabela, troque para body-sm 600 em Plus Jakarta Sans. Sukhumvit Set é exclusivamente vetor no wordmark do logo: nunca carregue ou referencie em CSS ou tokens.',
       iconT:'Ícones',
       iconI:'106 ícones Phosphor peso Light, no grid de 24px do design system — 52 do núcleo original e 54 acrescentados para pessoas, negócio, marketing, produto e utilidades. Clique para copiar o SVG; o botão baixa o arquivo. Todos usam currentColor — assumem a cor do contexto onde você colar.',
       iconSearch:'Buscar ícone…', iconZip:'Baixar todos (.zip)',
@@ -77,7 +77,7 @@
       aiI:'A assinatura de governança da marca. Toda peça tocada por IA declara essa procedência — visivelmente, e nunca só por cor. A palavra é obrigatória: é o que torna o marcador legível para quem não distingue as cores, e o que o torna auditável.',
       downT:'Downloads',
       downI:'Tudo empacotado. Os logos são SVG vetorial; os PNG vão junto como fallback para ferramentas que não aceitam vetor.',
-      footA:'Genesis Consulting · Manual de Identidade Visual v.01/2026',
+      footA:'Genesis Consulting · Manual de Identidade Visual v.11/2026',
       footB:'Em caso de dúvidas sobre a aplicação da identidade, procure o time de Marketing Institucional ou mande um e-mail para administrativo@genesisconsulting.com.',
       copied:'Copiado', copiedSvg:'SVG copiado', copyFail:'Não foi possível copiar — selecione manualmente',
       thToken:'Token', thSize:'Tam.', thLh:'Entrelinha', thLs:'Tracking', thWeight:'Peso',
@@ -92,7 +92,7 @@
       secPractices:['AI & Data','Digital Solutions','Cloud Computing','SAP','SAP Concur','Business Agility'],
       newTab:'abre em nova aba',
       markers:['Sugerido por IA','Adaptado por IA','Revisado por IA','Autoria humana'],
-      gridRows:[['Largura máx. de conteúdo','1200px'],['Gutter de página','40px'],['Colunas','12'],['Gap de grid','24px'],['Sidebar','280px'],['Modal máx.','560px'],['Breakpoints','320 · 800 · 1280'],['Alturas de controle','32 · 40 · 48px']]
+      gridRows:[['Largura máx. de conteúdo','1200px'],['Gutter de página','40px'],['Colunas','12'],['Gap de grid','24px'],['Sidebar','280px'],['Modal máx.','560px'],['Breakpoints','320 · 800 · 1280'],['Alturas de controle','32 · 40 · 48px'],['Tamanhos de ícone','16 · 24 · 32px']]
     },
     en: {
       skip:'Skip to content', themeDark:'Dark', themeLight:'Light',
@@ -121,9 +121,9 @@
       pairErrT:'The most common mistake in this system',
       pairErr:'A white label on #46a239 measures 2.87:1 and fails. The polarity of text/on-brand INVERTS between themes — never hardcode it to white.',
       typeT:'Typography',
-      typeI:'Plus Jakarta Sans carries the whole system. Space Mono has two jobs and only two: code and the label/tag eyebrow. Sukhumvit Set — the face in the printed guidelines — is logo vector and print, never live web text.',
-      typeOddT:'Two values look like mistakes and are not',
-      typeOdd:'heading/3 has POSITIVE +2px tracking, and label/tag has +10px. Both are deliberate — do not normalise them to zero.',
+      typeI:'Plus Jakarta Sans carries display headlines, headings (H1–H5), body copy, buttons, and form labels (weights 400, 500, 600, and 700). Space Mono is reserved for section eyebrows (heading-6 / label-tag) in uppercase at 14px with +0.2em tracking and concise technical metadata — never for body paragraphs or primary headings. Sukhumvit Set is strictly an outlined vector asset in the logo wordmark, never CSS or live web text.',
+      typeOddT:'Typography governance & Space Mono rule',
+      typeOdd:'heading-6 / label-tag uses Space Mono at 14px uppercase with +0.2em tracking and 30px line height — on narrow table columns, switch to body-sm 600 in Plus Jakarta Sans. Sukhumvit Set is strictly an outlined vector wordmark: never load or reference it in CSS or tokens.',
       iconT:'Icons',
       iconI:'106 Phosphor Light icons on the design system’s 24px grid — 52 from the original core and 54 added for people, business, marketing, product and utilities. Click to copy the SVG; the button downloads the file. All use currentColor — they take the colour of wherever you paste them.',
       iconSearch:'Search icons…', iconZip:'Download all (.zip)',
@@ -139,7 +139,7 @@
       aiI:'The brand’s governance signature. Every AI-touched piece declares that provenance — visibly, and never by colour alone. The word is mandatory: it is what makes the marker legible to people who cannot distinguish the colours, and what makes it auditable.',
       downT:'Downloads',
       downI:'Everything packaged. Logos are vector SVG; the PNGs ship alongside as a fallback for tools that will not take vector.',
-      footA:'Genesis Consulting · Visual Identity Guidelines v.01/2026',
+      footA:'Genesis Consulting · Visual Identity Guidelines v.11/2026',
       footB:'For questions about applying the identity, contact the Institutional Marketing team or email administrativo@genesisconsulting.com.',
       copied:'Copied', copiedSvg:'SVG copied', copyFail:'Could not copy — please select manually',
       thToken:'Token', thSize:'Size', thLh:'Line height', thLs:'Tracking', thWeight:'Weight',
@@ -154,7 +154,7 @@
       secPractices:['AI & Data','Digital Solutions','Cloud Computing','SAP','SAP Concur','Business Agility'],
       newTab:'opens in a new tab',
       markers:['AI-suggested','AI-adapted','AI-reviewed','Human-authored'],
-      gridRows:[['Content max-width','1200px'],['Page gutter','40px'],['Columns','12'],['Grid gap','24px'],['Sidebar','280px'],['Modal max','560px'],['Breakpoints','320 · 800 · 1280'],['Control heights','32 · 40 · 48px']]
+      gridRows:[['Content max-width','1200px'],['Page gutter','40px'],['Columns','12'],['Grid gap','24px'],['Sidebar','280px'],['Modal max','560px'],['Breakpoints','320 · 800 · 1280'],['Control heights','32 · 40 · 48px'],['Icon sizes','16 · 24 · 32px']]
     }
   };
 
@@ -275,16 +275,20 @@
     $('#typeTable').innerHTML = '<table><thead><tr><th>' + t('thToken') + '</th><th>' + t('thSize') +
       '</th><th>' + t('thLh') + '</th><th>' + t('thLs') + '</th><th>' + t('thWeight') +
       '</th></tr></thead><tbody>' + M.type.map(function (r) {
-        // cada token desenhado com a própria definição; ls vem como '+2px'
+        // cada token desenhado com a própria definição; lh pode trazer px entre parênteses
+        var lhCss = String(r.lh).split(' ')[0];
         var spec = 'font-family:' + (r.mono ? 'var(--mono)' : 'var(--font)') +
-          ';font-size:' + r.size + 'px;line-height:' + r.lh +
+          ';font-size:' + r.size + 'px;line-height:' + lhCss +
           ';letter-spacing:' + String(r.ls).replace('+', '') +
           ';font-weight:' + r.w +
+          (r.italic ? ';font-style:italic' : '') +
+          (r.ul ? ';text-decoration:underline' : '') +
           (r.uc ? ';text-transform:uppercase' : '');
+        var wLabel = r.w + (r.italic ? ' italic' : '') + (r.ul ? ' underline' : '');
         return '<tr><td><span class="tok-spec" style="' + spec + '">' + esc(r.token) +
           '</span>' + (r.mono ? ' <span class="tok">⌨</span>' : '') + '</td>' +
-          '<td><span class="val">' + r.size + 'px</span></td><td class="mono">' + r.lh +
-          '</td><td class="mono">' + r.ls + '</td><td class="mono">' + r.w + '</td></tr>';
+          '<td><span class="val">' + r.size + 'px</span></td><td class="mono">' + esc(r.lh) +
+          '</td><td class="mono">' + esc(r.ls) + '</td><td class="mono">' + esc(wLabel) + '</td></tr>';
       }).join('') + '</tbody></table>';
 
     /* spacing */
