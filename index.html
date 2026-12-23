@@ -9,7 +9,7 @@
 <!-- ?v= em cada asset: o GitHub Pages serve com Cache-Control: max-age=600, entao
      sem isso um deploy so aparece para quem ja visitou depois de 10 minutos.
      Bump obrigatorio a cada mudanca em style.css, app.js ou manifest.json. -->
-<link rel="stylesheet" href="assets/css/style.css?v=202611250434">
+<link rel="stylesheet" href="assets/css/style.css?v=202612221755">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
@@ -49,17 +49,20 @@
 <div class="shell">
   <nav class="side" aria-label="Seções">
     <ol>
-      <li><a href="#marca"        data-i18n="navBrand">A marca</a></li>
-      <li><a href="#logo"         data-i18n="navLogo">Logo</a></li>
-      <li><a href="#cores"        data-i18n="navColor">Cores</a></li>
-      <li><a href="#par"          data-i18n="navPair">Botões</a></li>
-      <li><a href="#tipografia"   data-i18n="navType">Tipografia</a></li>
-      <li><a href="#icones"       data-i18n="navIcons">Ícones</a></li>
-      <li><a href="#espacamento"  data-i18n="navSpace">Espaçamento</a></li>
-      <li><a href="#formas"       data-i18n="navShape">Formas</a></li>
+      <li><a href="#marca"          data-i18n="navBrand">A marca</a></li>
+      <li><a href="#voz"            data-i18n="navVoice">Voz da marca</a></li>
+      <li><a href="#logo"           data-i18n="navLogo">Logo</a></li>
+      <li><a href="#cores"          data-i18n="navColor">Cores</a></li>
+      <li><a href="#par"            data-i18n="navPair">Botões</a></li>
+      <li><a href="#tipografia"     data-i18n="navType">Tipografia</a></li>
+      <li><a href="#icones"         data-i18n="navIcons">Ícones</a></li>
+      <li><a href="#espacamento"    data-i18n="navSpace">Espaçamento</a></li>
+      <li><a href="#formas"         data-i18n="navShape">Formas</a></li>
       <li><a href="#acessibilidade" data-i18n="navA11y">Acessibilidade</a></li>
-      <li><a href="#ia"           data-i18n="navAI">Marcadores de IA</a></li>
-      <li><a href="#downloads"    data-i18n="navDown">Downloads</a></li>
+      <li><a href="#ia"             data-i18n="navAI">Marcadores de IA</a></li>
+      <li><a href="#imagem"         data-i18n="navImage">Imagem</a></li>
+      <li><a href="#aplicacoes"     data-i18n="navApps">Aplicações</a></li>
+      <li><a href="#downloads"      data-i18n="navDown">Downloads</a></li>
     </ol>
   </nav>
 
@@ -67,7 +70,7 @@
 
     <!-- HERO -->
     <section class="hero">
-      <p class="eyebrow" data-i18n="heroKicker">Manual de identidade visual · v.01/2026</p>
+      <p class="eyebrow" data-i18n="heroKicker">Manual de identidade visual · v.12/2026</p>
       <h1><span data-i18n="heroA">Movidos por valor.</span><br><em data-i18n="heroB">Focados em performance.</em></h1>
       <p class="lede" data-i18n="heroLede">Tudo que você precisa para aplicar a marca Genesis Consulting — pronto para copiar e baixar. Clique em qualquer cor, token ou ícone para copiar.</p>
       <div class="hero-cta">
@@ -83,13 +86,34 @@
       <div class="cards" id="practices"></div>
     </section>
 
+    <!-- VOZ DA MARCA -->
+    <section id="voz">
+      <h2 data-i18n="voiceT">Voz da marca</h2>
+      <p class="intro" data-i18n="voiceI">Tom técnico, medido e orientado a resultado. A marca fala com clareza sobre problemas críticos de negócio — sem jargão vazio nem informalidade excessiva.</p>
+      <div class="voice-grid" id="voiceContent"></div>
+    </section>
+
     <!-- LOGO -->
     <section id="logo">
       <h2 data-i18n="logoT">Logo</h2>
+      <p class="intro" data-i18n="logoI">Alterne o palco entre escuro e claro em cada card para conferir as versões branca e colorida. Clique em qualquer palco ou diagrama para ampliar.</p>
       <div class="logo-grid" id="logoGrid"></div>
+
+      <h3 data-i18n="logoClearT">Área de proteção</h3>
+      <p class="note" data-i18n="logoClearN">X corresponde à altura do símbolo. Use 1X de margem livre em todas as direções; 0,5X é tolerado apenas em layouts móveis densos.</p>
+      <div id="logoClearSpace"></div>
+
+      <h3 data-i18n="logoRedT">Escala de redução</h3>
+      <p class="note" data-i18n="logoRedN">Demonstração com os arquivos SVG originais em larguras reais de tela. Para impressão, a redução mínima permanece a confirmar em prova.</p>
+      <div id="logoReduction"></div>
+
+      <h3 data-i18n="logoMisT">Usos incorretos</h3>
+      <p class="note" data-i18n="logoMisN">Exemplos aplicados via CSS diretamente sobre o arquivo original do logo. Nunca publique nenhuma destas variações.</p>
+      <div class="misuse-grid" id="logoMisuse"></div>
+
       <div class="rules stack">
         <div><h4 data-i18n="logoR1T">Área de respiro</h4><p data-i18n="logoR1">1X — a altura do símbolo. Nenhum elemento invade essa zona. 0,5X é tolerado apenas em layout móvel denso.</p></div>
-        <div><h4 data-i18n="logoR2T">Redução mínima</h4><p data-i18n="logoR2">32px para o lockup horizontal · 64px para o vertical (Slogan) · 16px para o monograma isolado.</p></div>
+        <div><h4 data-i18n="logoR2T">Redução mínima</h4><p data-i18n="logoR2">32px para o lockup horizontal · 64px para o vertical (Slogan) · 16px para o monograma isolado · Impressão: a confirmar em prova.</p></div>
         <div><h4 data-i18n="logoR3T">Nunca</h4><p data-i18n="logoR3">Distorcer, rotacionar, recolorir fora dos temas, aplicar sombra ou contorno, nem usar a versão colorida sobre superfície escura — mede 1,95:1 e desaparece.</p></div>
       </div>
     </section>
@@ -97,7 +121,7 @@
     <!-- CORES -->
     <section id="cores">
       <h2 data-i18n="colorT">Cores</h2>
-      <p class="intro" data-i18n="colorI">Clique em qualquer amostra para copiar o hex. Todo neutro tem subtom verde — não existe cinza neutro neste sistema, e trocar por um cinza puro descaracteriza a marca visivelmente.</p>
+      <p class="intro" data-i18n="colorI">Clique na amostra para copiar o HEX ou use os atalhos abaixo de cada card para copiar RGB, Pantone ou token CSS. Todo neutro carrega subtom verde — não existe cinza puro neste sistema.</p>
       <h3 data-i18n="colorBrand">Marca</h3>
       <div class="swatches" id="swBrand"></div>
       <h3 data-i18n="colorNeutral">Neutros</h3>
@@ -106,8 +130,8 @@
       <p class="note" data-i18n="colorStatusN">Cada status é um par: um valor para o tema escuro, outro para o claro. Status nunca é comunicado só por cor — sempre acompanha ícone ou palavra.</p>
       <div class="swatches" id="swStatus"></div>
       <h3 data-i18n="colorViz">Rampa de dados</h3>
-      <div class="viz" id="swViz"></div>
-      <p class="note warn" data-i18n="colorVizN">Limitação conhecida: sob protanopia três séries não adjacentes se aproximam. Toda legenda nomeia a série COM o valor — o rótulo é o que carrega o sentido, não a cor.</p>
+      <div class="viz-wrap" id="swViz"></div>
+      <p class="note" data-i18n="colorVizN">Limitação conhecida: sob protanopia três séries não adjacentes se aproximam. Toda legenda nomeia a série COM o valor — o rótulo é o que carrega o sentido, não a cor.</p>
       <details class="dev">
         <summary data-i18n="devSummary">Para desenvolvedores</summary>
         <div id="semTable"></div>
@@ -160,6 +184,7 @@
         <input type="search" id="iconSearch" placeholder="Buscar ícone…" data-i18n-ph="iconSearch" aria-label="Buscar ícone">
         <a class="btn btn-sm" href="assets/downloads/genesis-icons.zip" download data-i18n="iconZip">Baixar todos (.zip)</a>
       </div>
+      <div class="icon-filters" id="iconFilters" role="group" aria-label="Filtrar ícones por categoria"></div>
       <div id="iconGrid"></div>
     </section>
 
@@ -196,11 +221,28 @@
       <div class="markers" id="markers"></div>
     </section>
 
-    <!-- DOWNLOADS -->
+    <!-- IMAGEM -->
+    <section id="imagem">
+      <h2 data-i18n="imgT">Imagem e grafismos</h2>
+      <p class="intro" data-i18n="imgI">Diretrizes visuais extraídas do DESIGN.md. Fotografia corporativa-documental com tratamento frio e desaturado para que o verde de marca seja o único elemento saturado na composição.</p>
+      <div id="imageGuide"></div>
+    </section>
+
+    <!-- APLICAÇÕES -->
+    <section id="aplicacoes">
+      <h2 data-i18n="appsT">Aplicações</h2>
+      <p class="intro" data-i18n="appsI">Esquemas técnicos das superfícies com restrições próprias: e-mail HTML travado no tema claro e canvases sociais com guias de área segura.</p>
+      <div id="appsGuide"></div>
+    </section>
+
+    <!-- DOWNLOADS & INVENTÁRIO -->
     <section id="downloads">
-      <h2 data-i18n="downT">Downloads</h2>
-      <p class="intro" data-i18n="downI">Tudo empacotado. Os logos são SVG vetorial; os PNG vão junto como fallback para ferramentas que não aceitam vetor.</p>
+      <h2 data-i18n="downT">Downloads e inventário</h2>
+      <p class="intro" data-i18n="downI">Tudo empacotado para download direto, seguido pelo inventário completo de ativos — incluindo pendências e materiais de circulação interna.</p>
       <div class="dl" id="dlGrid"></div>
+      <h3 data-i18n="invT">Inventário de arquivos</h3>
+      <p class="note" data-i18n="invN">Todo item da entrega está listado abaixo com formato, localização relativa, seção correspondente no guia e situação atual.</p>
+      <div class="table" id="inventoryTable"></div>
     </section>
 
     <footer class="foot">
@@ -210,7 +252,27 @@
   </main>
 </div>
 
+<dialog class="lightbox" id="lightbox" aria-modal="true" aria-labelledby="lbTitle">
+  <div class="lb-inner">
+    <div class="lb-head">
+      <div class="lb-meta">
+        <b id="lbTitle"></b>
+        <span id="lbSub"></span>
+      </div>
+      <div class="lb-actions">
+        <div class="seg seg-sm" id="lbStageSwitch" role="group" aria-label="Fundo da visualização" hidden>
+          <button type="button" data-lb-bg="dark" data-i18n="stageDark">Escuro</button>
+          <button type="button" data-lb-bg="light" data-i18n="stageLight">Claro</button>
+        </div>
+        <button type="button" class="lb-close" id="lbClose" aria-label="Fechar visualização">✕</button>
+      </div>
+    </div>
+    <div class="lb-stage" id="lbStage"></div>
+    <p class="lb-cap" id="lbCap"></p>
+  </div>
+</dialog>
+
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
-<script src="assets/js/app.js?v=202611250456"></script>
+<script src="assets/js/app.js?v=202612221755"></script>
 </body>
 </html>

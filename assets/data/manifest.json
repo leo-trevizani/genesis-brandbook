@@ -5,6 +5,8 @@
    "name": "Genesis Green",
    "hex": "#46a239",
    "token": "palette/green-500",
+   "cssVar": "--color-green-500",
+   "semanticVar": "--brand-primary",
    "pantone": "362 C",
    "rgb": "70, 162, 57",
    "cmyk": "75, 5, 100, 0",
@@ -17,6 +19,8 @@
    "name": "Genesis Deep Green",
    "hex": "#1b4a14",
    "token": "palette/green-900",
+   "cssVar": "--color-green-900",
+   "semanticVar": "--brand-primary",
    "pantone": "350 C",
    "rgb": "27, 74, 20",
    "cmyk": "75, 5, 100, 66",
@@ -29,6 +33,8 @@
    "name": "Accent Neon",
    "hex": "#8fc05d",
    "token": "palette/green-neon-400",
+   "cssVar": "--color-green-neon-400",
+   "semanticVar": "--brand-accent",
    "pantone": null,
    "rgb": "143, 192, 93",
    "cmyk": null,
@@ -36,61 +42,117 @@
     "pt": "Preenchimento e grafismo. Nunca texto — 1,89:1 no claro",
     "en": "Fill and large graphics only. Never text — 1.89:1 on light"
    }
+  },
+  {
+   "name": "Neon Deep",
+   "hex": "#578b23",
+   "token": "palette/green-neon-700",
+   "cssVar": "--color-green-neon-700",
+   "semanticVar": "--data-viz-2",
+   "pantone": null,
+   "rgb": "87, 139, 35",
+   "cmyk": null,
+   "role": {
+    "pt": "Par claro do Accent Neon para série 2 em gráficos",
+    "en": "Light-theme counterpart of Accent Neon for chart series 2"
+   }
   }
  ],
  "neutrals": [
   {
+   "name": "Paper",
+   "hex": "#ffffff",
+   "token": "palette/white-pure",
+   "cssVar": "--color-white-pure",
+   "semanticVar": "--surface-raised",
+   "rgb": "255, 255, 255",
+   "role": {
+    "pt": "Superfície de card no claro e fundo de e-mail",
+    "en": "Raised card surface on light and HTML email background"
+   }
+  },
+  {
    "name": "Mist",
    "hex": "#edf3ed",
    "token": "palette/neutral-0",
+   "cssVar": "--color-neutral-0",
+   "semanticVar": "--text-primary",
+   "rgb": "237, 243, 237",
    "role": {
-    "pt": "Texto principal no escuro",
-    "en": "Primary text on dark"
+    "pt": "Texto principal no escuro e fundo no claro",
+    "en": "Primary text on dark and page canvas on light"
    }
   },
   {
    "name": "Sage",
    "hex": "#8f9c8f",
    "token": "palette/neutral-400",
+   "cssVar": "--color-neutral-400",
+   "semanticVar": "--text-secondary",
+   "rgb": "143, 156, 143",
    "role": {
-    "pt": "Texto secundário",
-    "en": "Secondary text"
+    "pt": "Texto secundário no escuro",
+    "en": "Secondary text on dark"
    }
   },
   {
    "name": "Moss",
    "hex": "#798679",
    "token": "palette/neutral-500",
+   "cssVar": "--color-neutral-500",
+   "semanticVar": "--border-default",
+   "rgb": "121, 134, 121",
    "role": {
-    "pt": "Desabilitado, hairline",
-    "en": "Disabled, hairline"
+    "pt": "Desabilitado e borda significativa no escuro",
+    "en": "Disabled text and meaningful border on dark"
    }
   },
   {
    "name": "Slate Moss",
    "hex": "#3d433d",
    "token": "palette/neutral-700",
+   "cssVar": "--color-neutral-700",
+   "semanticVar": "--border-subtle",
+   "rgb": "61, 67, 61",
    "role": {
-    "pt": "Texto secundário no claro",
-    "en": "Secondary text on light"
+    "pt": "Texto secundário no claro e hairline no escuro",
+    "en": "Secondary text on light and hairline on dark"
    }
   },
   {
    "name": "Raised",
    "hex": "#242824",
    "token": "palette/neutral-800",
+   "cssVar": "--color-neutral-800",
+   "semanticVar": "--surface-raised",
+   "rgb": "36, 40, 36",
    "role": {
-    "pt": "Superfície de card",
-    "en": "Card surface"
+    "pt": "Superfície de card no escuro",
+    "en": "Card surface on dark"
    }
   },
   {
    "name": "Forest Black",
    "hex": "#030903",
    "token": "palette/neutral-950",
+   "cssVar": "--color-neutral-950",
+   "semanticVar": "--surface-page",
+   "rgb": "3, 9, 3",
    "role": {
-    "pt": "Superfície dominante",
-    "en": "Dominant surface"
+    "pt": "Superfície dominante e scrim",
+    "en": "Dominant surface and overlay scrim"
+   }
+  },
+  {
+   "name": "True Black",
+   "hex": "#000000",
+   "token": "palette/black-pure",
+   "cssVar": "--color-black-pure",
+   "semanticVar": "--brand-logo-mono",
+   "rgb": "0, 0, 0",
+   "role": {
+    "pt": "Exclusivo para chapa monocromática do logo (impressão)",
+    "en": "Reserved exclusively for monochrome logo plate (print)"
    }
   }
  ],
@@ -102,7 +164,10 @@
    },
    "dark": "#4bc37d",
    "light": "#256f44",
-   "token": "status/success"
+   "rgbDark": "75, 195, 125",
+   "rgbLight": "37, 111, 68",
+   "token": "status/success",
+   "cssVar": "--status-success"
   },
   {
    "name": {
@@ -111,7 +176,10 @@
    },
    "dark": "#f4776a",
    "light": "#b3261e",
-   "token": "status/error"
+   "rgbDark": "244, 119, 106",
+   "rgbLight": "179, 38, 30",
+   "token": "status/error",
+   "cssVar": "--status-error"
   },
   {
    "name": {
@@ -120,7 +188,10 @@
    },
    "dark": "#d69323",
    "light": "#8a5314",
-   "token": "status/warning"
+   "rgbDark": "214, 147, 35",
+   "rgbLight": "138, 83, 20",
+   "token": "status/warning",
+   "cssVar": "--status-warning"
   },
   {
    "name": {
@@ -129,7 +200,10 @@
    },
    "dark": "#5ba0fb",
    "light": "#0f5abd",
-   "token": "status/info"
+   "rgbDark": "91, 160, 251",
+   "rgbLight": "15, 90, 189",
+   "token": "status/info",
+   "cssVar": "--status-info"
   }
  ],
  "dataviz": [
@@ -138,6 +212,13 @@
   "#d69323",
   "#5ba0fb",
   "#f4776a"
+ ],
+ "datavizLight": [
+  "#1b4a14",
+  "#578b23",
+  "#8a5314",
+  "#0f5abd",
+  "#b3261e"
  ],
  "semantic": {
   "surface-page": {
